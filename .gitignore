@@ -1,0 +1,44 @@
+# Secrets & local environment (NEVER commit secrets)
+.env
+.env.*
+.env.local
+!.env.example
+
+# Local databases
+database/*.db
+database/*.db-shm
+database/*.db-wal
+*.db
+*.sqlite
+
+# Local generated projects & media
+projects/*
+!projects/.gitkeep
+logs/*
+!logs/.gitkeep
+data/
+
+# Temporary and rendered media
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.tmp
+
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
